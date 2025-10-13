@@ -516,6 +516,7 @@ const translations = {
     'aboutme.cert.3': 'Scoliosis',
     'aboutme.cert.4': 'SM System Sport',
     'aboutme.cert.5': 'Muscle chains',
+    'aboutme.cert.6': 'Vertebrovisceral Relationships',
     'aboutme.exp.title': 'Experience',
     'aboutme.exp.1': 'Practical experience',
     'aboutme.exp.2': 'Client satisfaction',
