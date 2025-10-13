@@ -199,6 +199,7 @@ const translations = {
     'aboutme.cert.3': 'Skolióza',
     'aboutme.cert.4': 'SM Systém Šport',
     'aboutme.cert.5': 'Svalové reťazce',
+    'aboutme.cert.6': 'Vertebroviscerálne Vzťahy',
     'aboutme.exp.title': 'Skúsenosti',
     'aboutme.exp.1': 'Skúsenosti v praxi',
     'aboutme.exp.2': 'Spokojnosť klientov',
